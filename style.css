@@ -1,0 +1,93 @@
+.RPL1{
+    color: white;
+    background-color: rgb(120, 120, 217);
+    padding: 10px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+*,
+html{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+nav{
+    color: white;
+    background-color: rgb(34, 34, 94);
+    padding: 10px;
+    text-align: center;
+    
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: 10px;
+    gap: 1rem;
+}
+nav ul a{
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+   
+}
+
+img{
+    padding: 10px;
+}
+
+.galeri{
+
+    text-align: left;
+    font-weight: bold;
+    text-align: center;
+
+}
+.body{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    text-align: center;
+    margin-left: 25px;
+    
+}
+.text{
+    color: black;
+    font-size: small;
+}
+.footer{
+
+    text-align: center;
+    padding: 15x;
+    background-color: rgb(34, 34, 94);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.pro{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+    margin-left: 25px;
+    background-color: rgb(255, 255, 255);
+    
+}
+body{
+    background-color: rgb(226, 226, 226);
+}
+.galeritext{
+  text-align: left;
+  font-weight: bolder;
+  font-size:30px;
+}
+div{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+    margin-left: 400px;
+    margin-right: 400px;
+    background-color: rgb(255, 255, 255);
+
+}
+
